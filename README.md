@@ -1,89 +1,148 @@
 
-# Hey there! 👋 I'm Anjali Ambare
+<div align="center">
 
-### Aspiring Software Developer | AI & Data Science Student
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:667eea,100:764ba2&height=130&section=header&text=ANJALI%20AMBARE&fontSize=42&fontColor=ffffff&fontAlignY=50&desc=Aspiring%20Software%20Developer&descAlignY=75&descSize=17" width="100%" />
 
-I enjoy building practical applications, exploring new technologies, and turning ideas into working solutions.
+</div>
 
-- 🎓 Pursuing Engineering in Artificial Intelligence & Data Science.
-- 💻 Interested in Full Stack Development and AI/ML.
-- 🌱 Currently learning Java, Spring Boot and modern development technologies.
-- 💼 Currently working as an Intern at Kiran.
-- 📚 Participating in the Oasis Infobyte Java Development Internship.
-- 🚀 Working on AURA – Autonomous University Resource Agent.
+<table>
+<tr>
+<td width="35%" align="center">
 
----
+## 👩‍💻 About Me
 
-## 🛠️ Tech Stack
+<img src="https://github.com/anjaliambare04-byte.png" width="160" style="border-radius:50%;" />
 
-### 💻 Programming Languages
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+### Anjali Ambare
 
-### 🎨 Frontend Development
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-
-### ⚙️ Backend Development
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge)
-
-### 🗄️ Database & Tools
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
----
-
-## 💼 Experience & Internships
-
-- **Kiran** – Currently working as an Intern.
-- **Oasis Infobyte** – Java Development Internship (Ongoing).
-
----
-
-## 🚀 Featured Projects
-
-### 1. AURA – Autonomous University Resource Agent
-An ongoing university resource assistant designed to bring academic planning, career guidance, task management and document-related features together.
-
-### 2. VerdixAI – AI-Based Crop Disease Detection
-A team project focused on crop disease detection through image uploads and AI-based analysis.
-
-### 3. Temple & Pilgrimage Crowd Management System
-A national-level hackathon project focused on improving crowd management at temples and pilgrimage destinations.
-
-### 4. Cafe Website
-A single-page website developed using HTML and CSS.
-
----
-
-## 📊 GitHub Statistics
-
-![Anjali's GitHub Stats](https://github-readme-stats.vercel.app/api?username=anjaliambare04-byte&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=anjaliambare04-byte&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-## 📈 Contribution Activity
-
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=anjaliambare04-byte&theme=tokyo-night&hide_border=true)
-
----
-
-
-## 🤝 Let's Connect
+**AI & Data Science Student**
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anjaliambare04-byte)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anjali-ambare-41b104301/)
 
+</td>
+<td width="65%">
+
+## Hi there! 👋
+
+I'm Anjali, an aspiring software developer pursuing Engineering in Artificial Intelligence and Data Science.
+
+- 💻 Interested in Full Stack Development and AI/ML.
+- 🌱 Exploring Java, backend development and modern technologies.
+- 🚀 Currently working on AURA – Autonomous University Resource Agent.
+- 💼 Currently working as an Intern at Kiran.
+- 📚 Participating in the Oasis Infobyte Java Development Internship.
+
+**My goal:** Keep learning, build useful applications and grow as a developer.
+
+</td>
+</tr>
+</table>
+
 ---
 
-⭐ Always learning, building and growing!
+## 🛠️ Technologies & Tools
+
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=java,python,js" />
+
+### Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,react" />
+
+### Backend & Database
+
+<img src="https://skillicons.dev/icons?i=spring,fastapi,mysql" />
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+
+</div>
+
+---
+
+## 🚀 My Projects
+
+<table>
+<tr>
+<td width="50%">
+
+### 🟣 AURA
+**Autonomous University Resource Agent**
+
+An ongoing university resource assistant for academic planning, career guidance, task management and document-related features.
+
+</td>
+<td width="50%">
+
+### 🌱 VerdixAI
+**AI-Based Crop Disease Detection**
+
+A team project focused on crop disease detection through image uploads and AI-based analysis.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🛕 Temple & Pilgrimage Crowd Management
+
+A national-level hackathon project focused on improving crowd management at pilgrimage destinations.
+
+</td>
+<td width="50%">
+
+### ☕ Cafe Website
+
+A single-page website developed using HTML and CSS.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 💼 Experience & Training
+
+- **Kiran** – Internship (Ongoing)
+- **Oasis Infobyte** – Java Development Internship (Ongoing)
+- **FUEL Fullstack by Capgemini** – Training
+
+---
+
+## 📊 GitHub Overview
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=anjaliambare04-byte&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" width="48%" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anjaliambare04-byte&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" width="48%" />
+
+</div>
+
+---
+
+## 📈 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=anjaliambare04-byte&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+
+</div>
+
+---
+
+<div align="center">
+
+### ✨ Thanks for visiting my profile!
+
+**Building my skills, one project at a time. 💜**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" />
+
+</div>
